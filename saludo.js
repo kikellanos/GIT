@@ -1,7 +1,7 @@
 // actualizacion nuevo comentario "hola"
 // saludo.js
 function saludo() {
-  alert("Hola, bienvenido!");
+  alert("Hola, bienvenidos todos!");
 }
 
 saludo();
